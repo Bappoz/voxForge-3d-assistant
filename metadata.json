@@ -1,0 +1,9 @@
+
+{
+  "name": "VoxForge 3D Assistant",
+  "description": "A sophisticated 3D object editor integrated with Gemini Live API for voice control, Google Search grounding for real-time insights, and high-quality TTS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
